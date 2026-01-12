@@ -8,11 +8,43 @@
   padding-bottom: 10px;
 }
 
-.part1Text{
-    font-size: 12px;
-    margin: 10px;
+.part1Text {
+  font-size: 12px;
+  margin: 10px;
 }
 
-.topHeaderPart1{
+.topHeaderPart1 {
+  display: flex;
+}
+
+.iconAndText {
+  display: flex;
+  gap: 5px;
+  color: gray;
+}
+
+.icon {
+  margin-top: 3px;
+}
+
+.fa-question {
+  border: 1px solid gray;
+  border-radius: 20px;
+  width: 23px;
+  height: 17px;
+  padding-top: 5px;
+  font-size: 13px;
+}
+
+.topHeaderPart2 {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.topHeader{
     display: flex;
+    justify-content: space-between;
+    padding: 15px;
 }
